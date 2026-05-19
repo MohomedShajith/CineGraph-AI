@@ -144,10 +144,6 @@ The model also explains recommendations in natural language.
 </p>
 
 <p align="center">
-  <img src="Screenshots/FastAPI-Swigger-UI-Input.png" width="900">
-</p>
-
-<p align="center">
   <img src="Screenshots/Streamlit-Neo4j-test.png" width="900">
 </p>
 
