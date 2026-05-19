@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+movie_env/
+model/cosine_similarity.pkl
+model/embedded_data.pkl
